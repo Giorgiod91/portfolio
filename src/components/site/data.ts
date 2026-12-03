@@ -77,6 +77,10 @@ const PROJECT_LINKS = {
     github: "https://github.com/Giorgiod91/picturaSearch",
     img: "/screenshots/picturasearch.png",
   },
+  study: {
+    github: "https://github.com/Giorgiod91/study-assistant",
+    img: "/screenshots/study-assistant.png",
+  },
   claudeship: { live: "https://claudeship.vercel.app" },
 };
 
@@ -161,6 +165,12 @@ export const CONTENT: Record<Lang, Content> = {
         desc: "Vorbereitung auf die AP1-Prüfung für Fachinformatiker: Aufgaben nach Themen, Prüfungssimulation mit Notenprognose, KI-Übungstests.",
         tags: ["Next.js", "Supabase", "Stripe", "Claude API"],
         ...PROJECT_LINKS.ap1,
+      },
+      {
+        title: "Study Assistant",
+        desc: "RAG-Lernbegleiter: PDFs und Skripte hochladen und Fragen dazu stellen. Claude antwortet nur aus dem eigenen Material, dazu Deadlines, Lerntracker und Word-Export.",
+        tags: ["Next.js", "FastAPI", "RAG", "ChromaDB", "Claude API"],
+        ...PROJECT_LINKS.study,
       },
       {
         title: "PraktikumsFinder",
@@ -275,6 +285,12 @@ export const CONTENT: Record<Lang, Content> = {
         desc: "Exam prep for German IT specialists: practice tasks by topic, exam simulation with grade forecast, AI-generated practice tests.",
         tags: ["Next.js", "Supabase", "Stripe", "Claude API"],
         ...PROJECT_LINKS.ap1,
+      },
+      {
+        title: "Study Assistant",
+        desc: "RAG study companion: upload PDFs and lecture notes and ask questions about them. Claude answers only from your own material, plus deadlines, a study tracker and Word export.",
+        tags: ["Next.js", "FastAPI", "RAG", "ChromaDB", "Claude API"],
+        ...PROJECT_LINKS.study,
       },
       {
         title: "PraktikumsFinder",
