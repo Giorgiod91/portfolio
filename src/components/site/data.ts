@@ -48,7 +48,7 @@ const SHOT = (name: string) => `/screenshots/session-atlas-${name}.png`;
 
 const PROJECT_LINKS = {
   ap1: {
-    live: "https://crack-the-test.vercel.app",
+    live: "https://ap1-ready.vercel.app",
     github: "https://github.com/Giorgiod91/CrackTheTest",
     img: "/screenshots/ap1ready.png",
   },
@@ -162,13 +162,13 @@ export const CONTENT: Record<Lang, Content> = {
     projects: [
       {
         title: "AP1 Ready",
-        desc: "Vorbereitung auf die AP1-Prüfung für Fachinformatiker: Aufgaben nach Themen, Prüfungssimulation mit Notenprognose, KI-Übungstests.",
+        desc: "Live-Produkt zur AP1-Prüfung für Fachinformatiker: über 140 Aufgaben mit Rechenweg, 90-Minuten-Simulation mit Notenprognose, Bezahlung über Stripe. Drei Aufgaben direkt auf der Startseite kostenlos testbar.",
         tags: ["Next.js", "Supabase", "Stripe", "Claude API"],
         ...PROJECT_LINKS.ap1,
       },
       {
         title: "Study Assistant",
-        desc: "RAG-Lernbegleiter: PDFs und Skripte hochladen und Fragen dazu stellen. Claude antwortet nur aus dem eigenen Material, dazu Deadlines, Lerntracker und Word-Export.",
+        desc: "RAG-Lernbegleiter: PDFs und Skripte hochladen und Fragen dazu stellen. Claude antwortet nur aus dem eigenen Material, dazu Deadlines, Lerntracker und Word-Export. Auch als Agent Skill für Claude Code, Codex und Cursor.",
         tags: ["Next.js", "FastAPI", "RAG", "ChromaDB", "Claude API"],
         ...PROJECT_LINKS.study,
       },
@@ -282,13 +282,13 @@ export const CONTENT: Record<Lang, Content> = {
     projects: [
       {
         title: "AP1 Ready",
-        desc: "Exam prep for German IT specialists: practice tasks by topic, exam simulation with grade forecast, AI-generated practice tests.",
+        desc: "Live product for the German IT specialist exam (AP1): 140+ tasks with worked solutions, 90-minute exam simulation with grade forecast, Stripe payments. Three tasks free to try right on the landing page.",
         tags: ["Next.js", "Supabase", "Stripe", "Claude API"],
         ...PROJECT_LINKS.ap1,
       },
       {
         title: "Study Assistant",
-        desc: "RAG study companion: upload PDFs and lecture notes and ask questions about them. Claude answers only from your own material, plus deadlines, a study tracker and Word export.",
+        desc: "RAG study companion: upload PDFs and lecture notes and ask questions about them. Claude answers only from your own material, plus deadlines, a study tracker and Word export. Also available as an agent skill for Claude Code, Codex and Cursor.",
         tags: ["Next.js", "FastAPI", "RAG", "ChromaDB", "Claude API"],
         ...PROJECT_LINKS.study,
       },
